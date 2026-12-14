@@ -1,7 +1,7 @@
 FROM debian:bookworm-slim
 
-ARG DATA_URL="https://downloads.wenglab.org/V4-hg38.Gene-Links.Computational-Methods.rE2G.txt.gz"
-ARG DATA_FILE="V4-hg38.Gene-Links.Computational-Methods.rE2G.txt.gz"
+ARG DATA_URL="https://hgdownload.soe.ucsc.edu/gbdb/hg38/encode4/regulation/tfRpeak/TFrPeakClusters.bb"
+ARG DATA_FILE="TFrPeakClusters.bb"
 
 
 RUN apt-get update \
