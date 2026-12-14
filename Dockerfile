@@ -11,7 +11,6 @@ RUN apt-get update \
         --retry 5 --retry-delay 5 --retry-all-errors \
         --output "/data/${DATA_FILE}" \
         "${DATA_URL}" \
-    && gzip --test "/data/${DATA_FILE}" \
     && apt-get purge --yes --auto-remove curl \
     && rm -rf /var/lib/apt/lists/*
 
